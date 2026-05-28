@@ -1,6 +1,8 @@
 # Creative Logic Reconstruction Skill
 
-A Codex skill for reconstructing why a product, work, creator, team, company, or strategy is shaped the way it is.
+An agent skill for reconstructing why a product, work, creator, team, company, or strategy is shaped the way it is.
+
+It is written as a `SKILL.md`-based skill and is intended to work in agent runtimes that support this skill format, including Claude Code-style and Codex-style skill directories.
 
 It is designed for outside-view analysis:
 
@@ -42,7 +44,20 @@ Copy the skill folder into your skills directory:
 cp -R creative-logic-reconstruction ~/.agents/skills/
 ```
 
-If your Codex setup uses another skill root, copy it there instead.
+Use the skill root for your agent runtime. Common examples:
+
+```bash
+# Claude Code-style local skills
+cp -R creative-logic-reconstruction ~/.claude/skills/
+
+# Codex / agents-style local skills
+cp -R creative-logic-reconstruction ~/.agents/skills/
+
+# Other runtimes
+cp -R creative-logic-reconstruction <your-skill-root>/
+```
+
+The important part is that the runtime can discover `creative-logic-reconstruction/SKILL.md`.
 
 ## Usage
 
