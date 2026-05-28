@@ -1,0 +1,8 @@
+interface:
+  display_name: "Creative Logic Reconstruction"
+  short_description: "Reconstruct why products and works are shaped this way"
+  brand_color: "#5B6B7A"
+  default_prompt: "Use $creative-logic-reconstruction to analyze why this product, work, or creator made these choices and what can be learned from them."
+
+policy:
+  allow_implicit_invocation: true
